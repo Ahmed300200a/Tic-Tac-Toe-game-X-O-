@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html>
+ <head>
+        <title>TIC-TAC-TOE</title>
+        <link rel="stylesheet" href="style.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Arvo:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">        
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="title" content="Tic-Tac-Toe X/O">
+        <meta charset="UTF-8">
+        <meta name="description" content="A simple Tic-Tac-Toe game with amazing features.">  
+
+</head>
+ 
+<body>
+  <!--first page--> 
+  <div class="container-fr" id="container-fr">
+    <div class="container">
+      <header>
+        <div class="setting" id="settinglist">
+            <div class="sign" id="signlist1">___</div>
+            <div class="sign">___</div>
+            <div class="sign" id="signlist2">___</div>
+            <div id="list">
+              <span><a href="#input">Game</a></span>
+              <span><a href="#Rules">Rules</a></span>
+              <span><a href="#footer">Contact</a></span>
+            </div>
+        </div> 
+        <div class="title">
+            <h1>TIC-TAC-TOE</h1>
+            <p>play amazing games against your friends and computer</p>
+        </div>
+        <div class="image">
+          <img src="https://www.topgames.com/cdn-cgi/image/quality=78,format=auto/thumb/games/Tic-Tac-Toe-2-Player-Glow-Xoxo.jpg" alt="Tic-Tac-Toe Logo">
+          </div>
+          
+          
+      </header>  
+      <form>
+        <div class="input" id="input">
+          
+          
+        <input type="text" id="player1" placeholder="Enter your name" required maxlength="15">
+        
+        </div>
+        <i style="color:aqua" class="fas fa-sava"></i>
+      </form>
+      <div class="message" id="msg">
+        <div class="contain-msg">
+        <h2>This Mode is not availabe</h2>
+        <p>We have trying to make it available as soon as possible</p>
+        </div>
+      </div>
+        <div class="btns">
+          <div class="friends" id="friends">
+            <span class="move up"></span>
+            <div class="btn">
+                <div class="friend-btn">Vs Friends</div>
+            </div>
+            <span class="move down"></span>
+          </div>
+          <div class="friend-mode" id="friendmode">
+            
+          <div class="friendsMode">
+            <span class="move up"></span>
+            <div class="btn">
+                <div class="friend-btn offline">Offline</div>
+            </div>
+            <span class="move down"></span>
+          </div>
+          <div class="friendsMode">
+            <span class="move up"></span>
+            <div class="btn">
+                <div class="friend-btn online">Online</div>
+            </div>
+            <span class="move down"></span>
+          </div>
+          </div>
+          <div class="computers" id="computers">
+            <span class="move up"></span>
+            <div class="btn">
+                <div class="computer-btn">Vs Computer</div>
+            </div>
+            <span class="move down"></span>
+          </div>
+          <div class="com-mode" id="commode">
+            
+            <div class="comsMode">
+              <span class="move up"></span>
+              <div class="btn">
+                  <div class="friend-btn com-btn easy" id="easy">Easy</div>
+              </div>
+              <span class="move down"></span>
+            </div>
+            <div class="comsMode">
+              <span class="move up"></span>
+              <div class="btn">
+                  <div class="friend-btn com-btn normal" id="normal">Normal</div>
+              </div>
+              <span class="move down"></span>
+            </div>
+            <div class="comsMode">
+                <span class="move up"></span>
+                <div class="btn">
+                    <div class="friend-btn com-btn hard" id="hard">Hard</div>
+                </div>
+                <span class="move down"></span>
+              </div>
+            </div>
+        </div>
+            
+  </div>
+ </div> 
+  <!--End first page-->
+ <!--second page-->
+<div class="game" id="game">
+    <div class="container">
+        <header>
+            <i class="fas fa-circle-arrow-left" id="back"></i>
+            <h1 id="title-level">xxxx</h1>
+            <i class="fas fa-gear" onclick="settings()"></i>
+        </header>
+        <div class="details">
+       <div class="pl1 pl">  
+     <h2 id="playerName">Player1</h2>
+     <div>
+         X
+      </div>
+     </div>
+     <div class="score">
+          <h2>Score</h2>
+          <div class="container-score">
+          <div class="pl1-score" id="pl1-score">0</div>
+          <div>:</div>
+          <div class="pl2-score" id="pl2-score">0</div>
+
+          </div>
+      </div>
+          <div class="pl2 pl">
+                <h2 class="opponent">Player2</h2> 
+                <div>
+                    O
+                </div>
+         </div>
+       </div>
+       <div class="thinking" id="thinking">
+         <div class="load l1"></div>
+         <div class="load l2"></div>
+         <div class="load l3"></div>
+       </div>    
+        <div class="game-board" id="board">
+
+            </div>
+        <div class="contain-btns" id="endgame">
+          <div class="gamebtn" id="playagain">PLay again</div>
+          <div class="gamebtn" id="mainmenu">Main menu</div>
+        </div>
+       </div> 
+    </div>
+
+</div>
+<section>
+
+</section>
+<footer id="footer">
+  <div class="contact"><h4>Contact us:</h4> <a href="https://wa.me/+20 1016079135" target="_blank"> <i class="fab fa-whatsapp"></i> </a>
+<a href="mailto:ahmedhamoo162008@gmail.com"><i class="fab fa-facebook-messenger"></i> </a>
+<a href="mailto:ahmedhamoo162008@gmail.com"><i class="fas fa-envelope"></i> </a>
+
+    </div>
+&#169; 2025 <span>Ahmed Mahmoud</span>| All rights reserved
+
+</footer> 
+ <script src="XOcontrol.js"></script>   
+ </body>   
+</html>
